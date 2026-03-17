@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<style>
+/* Body styling */
+body {
+  background: linear-gradient(to right, blue, white, red);
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+}
+
+/* Headings */
+h1 {
+  color: black;
+}
+
+h4 {
+  color: black;
+}
+
+/* Navigation bar */
+nav {
+  background-color: blue;
+  padding: 10px;
+  text-align: center;
+}
+
+/* Navigation links */
+nav a {
+  color: red;
+  margin: 10px;
+  text-decoration: none;
+}
+
+/* Hover pseudoclass */
+nav a:hover {
+  color: lightgray;
+}
+
+/* Class selectors */
+.section {
+  padding: 20px;
+}
+
+.box {
+  border: 1px solid white;
+  margin: 10px;
+  padding: 10px;
+}
+
+/* ID selector */
+#highlight {
+  color: darkred;
+  font-weight: bold;
+}
+
+/* Span styling */
+#highlight {
+  color: blue;
+}
+
+</style>
+</head>
+
+<body>
+
+<body>
+  <h1>Welcome</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+  </nav>
+  <div class="section">
+    <p>Some content here</p>
+  </div>
+</body>
+
+</body>
+
+</html>
